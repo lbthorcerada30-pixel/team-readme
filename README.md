@@ -9,6 +9,12 @@ This is for CS3, Section Sodium, under Sir Kyle Enorio.
 | Rhoujan Jay P. Trinidad | Collaborator | [@Jayr0w](https://github.com/partner-username) |
 | Alexa Johanna E. Barraca | Collaborator | [@alix108](https://github.com/partner-username) |
 
+## Meeting Schedule
+| Day | Time |
+|-----|------|
+| Monday | 4:00 PM |
+| Thursday | 5:00 PM |
+
 ## Contact
 Ask us questions through the issues tab.
 ## Learning Goals

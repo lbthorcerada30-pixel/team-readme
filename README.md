@@ -1,6 +1,6 @@
 # Horcerada, Lady Bielle T., Trinidad, Rhoujan Jay P., Barraca, Alexa Johanna E.
 ## About
-This repository is for our branching and merge conflict activity.
+This is for CS3, Section Sodium, under Sir Kyle Enorio.
 ## Members
 
 | Name | Role | GitHub Username |

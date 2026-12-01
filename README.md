@@ -1,4 +1,13 @@
 # Horcerada, Lady Bielle T., Trinidad, Rhoujan Jay P., Barraca, Alexa Johanna E.
+
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+  
 ## About
 This is for CS3, Section Sodium, under Sir Kyle Enorio.
 ## Members

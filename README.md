@@ -14,6 +14,11 @@ This is for CS3, Section Sodium, under Sir Kyle Enorio.
 |-----|------|
 | Monday | 4:00 PM |
 | Thursday | 5:00 PM |
+## Tools We Use
+
+- GitHub
+- Visual Studio Code
+- Facebook Messenger
 
 ## Contact
 Ask us questions through the issues tab.

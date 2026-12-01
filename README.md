@@ -9,6 +9,12 @@ This is for CS3, Section Sodium, under Sir Kyle Enorio.
 | Rhoujan Jay P. Trinidad | Collaborator | [@Jayr0w](https://github.com/partner-username) |
 | Alexa Johanna E. Barraca | Collaborator | [@alix108](https://github.com/partner-username) |
 
+## Tools We Use
+
+- GitHub
+- Visual Studio Code
+- Facebook Messenger
+
 ## Contact
 Ask us questions through the issues tab.
 ## Learning Goals

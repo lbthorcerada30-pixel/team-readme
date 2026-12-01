@@ -1,6 +1,6 @@
 # Horcerada, Lady Bielle T., Trinidad, Rhoujan Jay P., Barraca, Alexa Johanna E.
 ## About
-This repository is for our branching and merge conflict activity.
+We are second-year BS Computer Science students.
 ## Members
 
 | Name | Role | GitHub Username |
